@@ -1,0 +1,1660 @@
+{
+  "fontFamily": "Pebble",
+  "style": "Solid & Rounded",
+  "version": "1.1.0",
+  "count": 236,
+  "icons": [
+    {
+      "name": "power",
+      "category": "System & Session",
+      "codepoint": "U+E000",
+      "hex": "e000",
+      "char": ""
+    },
+    {
+      "name": "reboot",
+      "category": "System & Session",
+      "codepoint": "U+E001",
+      "hex": "e001",
+      "char": ""
+    },
+    {
+      "name": "suspend",
+      "category": "System & Session",
+      "codepoint": "U+E002",
+      "hex": "e002",
+      "char": ""
+    },
+    {
+      "name": "hibernate",
+      "category": "System & Session",
+      "codepoint": "U+E003",
+      "hex": "e003",
+      "char": ""
+    },
+    {
+      "name": "lock",
+      "category": "System & Session",
+      "codepoint": "U+E004",
+      "hex": "e004",
+      "char": ""
+    },
+    {
+      "name": "unlock",
+      "category": "System & Session",
+      "codepoint": "U+E005",
+      "hex": "e005",
+      "char": ""
+    },
+    {
+      "name": "logout",
+      "category": "System & Session",
+      "codepoint": "U+E006",
+      "hex": "e006",
+      "char": ""
+    },
+    {
+      "name": "switch-user",
+      "category": "System & Session",
+      "codepoint": "U+E007",
+      "hex": "e007",
+      "char": ""
+    },
+    {
+      "name": "settings",
+      "category": "System & Session",
+      "codepoint": "U+E008",
+      "hex": "e008",
+      "char": ""
+    },
+    {
+      "name": "sliders",
+      "category": "System & Session",
+      "codepoint": "U+E009",
+      "hex": "e009",
+      "char": ""
+    },
+    {
+      "name": "system-update",
+      "category": "System & Session",
+      "codepoint": "U+E00A",
+      "hex": "e00a",
+      "char": ""
+    },
+    {
+      "name": "search",
+      "category": "System & Session",
+      "codepoint": "U+E00B",
+      "hex": "e00b",
+      "char": ""
+    },
+    {
+      "name": "app-grid",
+      "category": "System & Session",
+      "codepoint": "U+E00C",
+      "hex": "e00c",
+      "char": ""
+    },
+    {
+      "name": "info",
+      "category": "System & Session",
+      "codepoint": "U+E00D",
+      "hex": "e00d",
+      "char": ""
+    },
+    {
+      "name": "help",
+      "category": "System & Session",
+      "codepoint": "U+E00E",
+      "hex": "e00e",
+      "char": ""
+    },
+    {
+      "name": "ws-active",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E020",
+      "hex": "e020",
+      "char": ""
+    },
+    {
+      "name": "ws-inactive",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E021",
+      "hex": "e021",
+      "char": ""
+    },
+    {
+      "name": "ws-urgent",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E022",
+      "hex": "e022",
+      "char": ""
+    },
+    {
+      "name": "ws-dot",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E023",
+      "hex": "e023",
+      "char": ""
+    },
+    {
+      "name": "ws-0",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E024",
+      "hex": "e024",
+      "char": ""
+    },
+    {
+      "name": "ws-1",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E025",
+      "hex": "e025",
+      "char": ""
+    },
+    {
+      "name": "ws-2",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E026",
+      "hex": "e026",
+      "char": ""
+    },
+    {
+      "name": "ws-3",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E027",
+      "hex": "e027",
+      "char": ""
+    },
+    {
+      "name": "ws-4",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E028",
+      "hex": "e028",
+      "char": ""
+    },
+    {
+      "name": "ws-5",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E029",
+      "hex": "e029",
+      "char": ""
+    },
+    {
+      "name": "ws-6",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E02A",
+      "hex": "e02a",
+      "char": ""
+    },
+    {
+      "name": "ws-7",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E02B",
+      "hex": "e02b",
+      "char": ""
+    },
+    {
+      "name": "ws-8",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E02C",
+      "hex": "e02c",
+      "char": ""
+    },
+    {
+      "name": "ws-9",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E02D",
+      "hex": "e02d",
+      "char": ""
+    },
+    {
+      "name": "win-close",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E02E",
+      "hex": "e02e",
+      "char": ""
+    },
+    {
+      "name": "win-minimize",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E02F",
+      "hex": "e02f",
+      "char": ""
+    },
+    {
+      "name": "win-maximize",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E030",
+      "hex": "e030",
+      "char": ""
+    },
+    {
+      "name": "win-restore",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E031",
+      "hex": "e031",
+      "char": ""
+    },
+    {
+      "name": "win-fullscreen",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E032",
+      "hex": "e032",
+      "char": ""
+    },
+    {
+      "name": "win-pin",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E033",
+      "hex": "e033",
+      "char": ""
+    },
+    {
+      "name": "win-floating",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E034",
+      "hex": "e034",
+      "char": ""
+    },
+    {
+      "name": "win-tiling",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E035",
+      "hex": "e035",
+      "char": ""
+    },
+    {
+      "name": "layout-split-h",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E036",
+      "hex": "e036",
+      "char": ""
+    },
+    {
+      "name": "layout-split-v",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E037",
+      "hex": "e037",
+      "char": ""
+    },
+    {
+      "name": "layout-grid",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E038",
+      "hex": "e038",
+      "char": ""
+    },
+    {
+      "name": "layout-monocle",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E039",
+      "hex": "e039",
+      "char": ""
+    },
+    {
+      "name": "layout-master",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E03A",
+      "hex": "e03a",
+      "char": ""
+    },
+    {
+      "name": "layout-tabbed",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E03B",
+      "hex": "e03b",
+      "char": ""
+    },
+    {
+      "name": "layout-overview",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E03C",
+      "hex": "e03c",
+      "char": ""
+    },
+    {
+      "name": "display-single",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E03D",
+      "hex": "e03d",
+      "char": ""
+    },
+    {
+      "name": "display-dual",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E03E",
+      "hex": "e03e",
+      "char": ""
+    },
+    {
+      "name": "display-mirror",
+      "category": "Workspaces & Windows",
+      "codepoint": "U+E03F",
+      "hex": "e03f",
+      "char": ""
+    },
+    {
+      "name": "volume-mute",
+      "category": "Audio & Media",
+      "codepoint": "U+E040",
+      "hex": "e040",
+      "char": ""
+    },
+    {
+      "name": "volume-low",
+      "category": "Audio & Media",
+      "codepoint": "U+E041",
+      "hex": "e041",
+      "char": ""
+    },
+    {
+      "name": "volume-med",
+      "category": "Audio & Media",
+      "codepoint": "U+E042",
+      "hex": "e042",
+      "char": ""
+    },
+    {
+      "name": "volume-high",
+      "category": "Audio & Media",
+      "codepoint": "U+E043",
+      "hex": "e043",
+      "char": ""
+    },
+    {
+      "name": "speaker",
+      "category": "Audio & Media",
+      "codepoint": "U+E044",
+      "hex": "e044",
+      "char": ""
+    },
+    {
+      "name": "headphones",
+      "category": "Audio & Media",
+      "codepoint": "U+E045",
+      "hex": "e045",
+      "char": ""
+    },
+    {
+      "name": "headset",
+      "category": "Audio & Media",
+      "codepoint": "U+E046",
+      "hex": "e046",
+      "char": ""
+    },
+    {
+      "name": "earbuds",
+      "category": "Audio & Media",
+      "codepoint": "U+E047",
+      "hex": "e047",
+      "char": ""
+    },
+    {
+      "name": "mic",
+      "category": "Audio & Media",
+      "codepoint": "U+E048",
+      "hex": "e048",
+      "char": ""
+    },
+    {
+      "name": "mic-mute",
+      "category": "Audio & Media",
+      "codepoint": "U+E049",
+      "hex": "e049",
+      "char": ""
+    },
+    {
+      "name": "play",
+      "category": "Audio & Media",
+      "codepoint": "U+E04A",
+      "hex": "e04a",
+      "char": ""
+    },
+    {
+      "name": "pause",
+      "category": "Audio & Media",
+      "codepoint": "U+E04B",
+      "hex": "e04b",
+      "char": ""
+    },
+    {
+      "name": "stop",
+      "category": "Audio & Media",
+      "codepoint": "U+E04C",
+      "hex": "e04c",
+      "char": ""
+    },
+    {
+      "name": "prev",
+      "category": "Audio & Media",
+      "codepoint": "U+E04D",
+      "hex": "e04d",
+      "char": ""
+    },
+    {
+      "name": "next",
+      "category": "Audio & Media",
+      "codepoint": "U+E04E",
+      "hex": "e04e",
+      "char": ""
+    },
+    {
+      "name": "rewind",
+      "category": "Audio & Media",
+      "codepoint": "U+E04F",
+      "hex": "e04f",
+      "char": ""
+    },
+    {
+      "name": "fast-forward",
+      "category": "Audio & Media",
+      "codepoint": "U+E050",
+      "hex": "e050",
+      "char": ""
+    },
+    {
+      "name": "shuffle",
+      "category": "Audio & Media",
+      "codepoint": "U+E051",
+      "hex": "e051",
+      "char": ""
+    },
+    {
+      "name": "repeat",
+      "category": "Audio & Media",
+      "codepoint": "U+E052",
+      "hex": "e052",
+      "char": ""
+    },
+    {
+      "name": "repeat-one",
+      "category": "Audio & Media",
+      "codepoint": "U+E053",
+      "hex": "e053",
+      "char": ""
+    },
+    {
+      "name": "music",
+      "category": "Audio & Media",
+      "codepoint": "U+E054",
+      "hex": "e054",
+      "char": ""
+    },
+    {
+      "name": "equalizer",
+      "category": "Audio & Media",
+      "codepoint": "U+E055",
+      "hex": "e055",
+      "char": ""
+    },
+    {
+      "name": "wifi-off",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E060",
+      "hex": "e060",
+      "char": ""
+    },
+    {
+      "name": "wifi-none",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E061",
+      "hex": "e061",
+      "char": ""
+    },
+    {
+      "name": "wifi-1",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E062",
+      "hex": "e062",
+      "char": ""
+    },
+    {
+      "name": "wifi-2",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E063",
+      "hex": "e063",
+      "char": ""
+    },
+    {
+      "name": "wifi-3",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E064",
+      "hex": "e064",
+      "char": ""
+    },
+    {
+      "name": "wifi-4",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E065",
+      "hex": "e065",
+      "char": ""
+    },
+    {
+      "name": "wifi-lock",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E066",
+      "hex": "e066",
+      "char": ""
+    },
+    {
+      "name": "ethernet",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E067",
+      "hex": "e067",
+      "char": ""
+    },
+    {
+      "name": "ethernet-off",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E068",
+      "hex": "e068",
+      "char": ""
+    },
+    {
+      "name": "bluetooth",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E069",
+      "hex": "e069",
+      "char": ""
+    },
+    {
+      "name": "bluetooth-off",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E06A",
+      "hex": "e06a",
+      "char": ""
+    },
+    {
+      "name": "bluetooth-connected",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E06B",
+      "hex": "e06b",
+      "char": ""
+    },
+    {
+      "name": "bluetooth-pairing",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E06C",
+      "hex": "e06c",
+      "char": ""
+    },
+    {
+      "name": "airplane",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E06D",
+      "hex": "e06d",
+      "char": ""
+    },
+    {
+      "name": "hotspot",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E06E",
+      "hex": "e06e",
+      "char": ""
+    },
+    {
+      "name": "cellular",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E06F",
+      "hex": "e06f",
+      "char": ""
+    },
+    {
+      "name": "vpn",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E070",
+      "hex": "e070",
+      "char": ""
+    },
+    {
+      "name": "vpn-off",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E071",
+      "hex": "e071",
+      "char": ""
+    },
+    {
+      "name": "globe",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E072",
+      "hex": "e072",
+      "char": ""
+    },
+    {
+      "name": "upload",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E073",
+      "hex": "e073",
+      "char": ""
+    },
+    {
+      "name": "download",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E074",
+      "hex": "e074",
+      "char": ""
+    },
+    {
+      "name": "sync",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E075",
+      "hex": "e075",
+      "char": ""
+    },
+    {
+      "name": "battery-alert",
+      "category": "Battery & Power",
+      "codepoint": "U+E080",
+      "hex": "e080",
+      "char": ""
+    },
+    {
+      "name": "battery-20",
+      "category": "Battery & Power",
+      "codepoint": "U+E081",
+      "hex": "e081",
+      "char": ""
+    },
+    {
+      "name": "battery-40",
+      "category": "Battery & Power",
+      "codepoint": "U+E082",
+      "hex": "e082",
+      "char": ""
+    },
+    {
+      "name": "battery-60",
+      "category": "Battery & Power",
+      "codepoint": "U+E083",
+      "hex": "e083",
+      "char": ""
+    },
+    {
+      "name": "battery-80",
+      "category": "Battery & Power",
+      "codepoint": "U+E084",
+      "hex": "e084",
+      "char": ""
+    },
+    {
+      "name": "battery-full",
+      "category": "Battery & Power",
+      "codepoint": "U+E085",
+      "hex": "e085",
+      "char": ""
+    },
+    {
+      "name": "battery-charging",
+      "category": "Battery & Power",
+      "codepoint": "U+E086",
+      "hex": "e086",
+      "char": ""
+    },
+    {
+      "name": "ac-plug",
+      "category": "Battery & Power",
+      "codepoint": "U+E087",
+      "hex": "e087",
+      "char": ""
+    },
+    {
+      "name": "profile-saver",
+      "category": "Battery & Power",
+      "codepoint": "U+E088",
+      "hex": "e088",
+      "char": ""
+    },
+    {
+      "name": "profile-balanced",
+      "category": "Battery & Power",
+      "codepoint": "U+E089",
+      "hex": "e089",
+      "char": ""
+    },
+    {
+      "name": "profile-performance",
+      "category": "Battery & Power",
+      "codepoint": "U+E08A",
+      "hex": "e08a",
+      "char": ""
+    },
+    {
+      "name": "cpu",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A0",
+      "hex": "e0a0",
+      "char": ""
+    },
+    {
+      "name": "ram",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A1",
+      "hex": "e0a1",
+      "char": ""
+    },
+    {
+      "name": "gpu",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A2",
+      "hex": "e0a2",
+      "char": ""
+    },
+    {
+      "name": "disk",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A3",
+      "hex": "e0a3",
+      "char": ""
+    },
+    {
+      "name": "temp",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A4",
+      "hex": "e0a4",
+      "char": ""
+    },
+    {
+      "name": "fan",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A5",
+      "hex": "e0a5",
+      "char": ""
+    },
+    {
+      "name": "activity",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A6",
+      "hex": "e0a6",
+      "char": ""
+    },
+    {
+      "name": "brightness-low",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A7",
+      "hex": "e0a7",
+      "char": ""
+    },
+    {
+      "name": "brightness-med",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A8",
+      "hex": "e0a8",
+      "char": ""
+    },
+    {
+      "name": "brightness-high",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0A9",
+      "hex": "e0a9",
+      "char": ""
+    },
+    {
+      "name": "night-light",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0AA",
+      "hex": "e0aa",
+      "char": ""
+    },
+    {
+      "name": "dark-mode",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0AB",
+      "hex": "e0ab",
+      "char": ""
+    },
+    {
+      "name": "light-mode",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0AC",
+      "hex": "e0ac",
+      "char": ""
+    },
+    {
+      "name": "keyboard",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0AD",
+      "hex": "e0ad",
+      "char": ""
+    },
+    {
+      "name": "mouse",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0AE",
+      "hex": "e0ae",
+      "char": ""
+    },
+    {
+      "name": "touchpad",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0AF",
+      "hex": "e0af",
+      "char": ""
+    },
+    {
+      "name": "touchpad-off",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0B0",
+      "hex": "e0b0",
+      "char": ""
+    },
+    {
+      "name": "usb",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0B1",
+      "hex": "e0b1",
+      "char": ""
+    },
+    {
+      "name": "gamepad",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0B2",
+      "hex": "e0b2",
+      "char": ""
+    },
+    {
+      "name": "printer",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0B3",
+      "hex": "e0b3",
+      "char": ""
+    },
+    {
+      "name": "webcam",
+      "category": "Hardware & Peripherals",
+      "codepoint": "U+E0B4",
+      "hex": "e0b4",
+      "char": ""
+    },
+    {
+      "name": "bell",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C0",
+      "hex": "e0c0",
+      "char": ""
+    },
+    {
+      "name": "bell-badge",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C1",
+      "hex": "e0c1",
+      "char": ""
+    },
+    {
+      "name": "bell-off",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C2",
+      "hex": "e0c2",
+      "char": ""
+    },
+    {
+      "name": "inbox",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C3",
+      "hex": "e0c3",
+      "char": ""
+    },
+    {
+      "name": "clock",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C4",
+      "hex": "e0c4",
+      "char": ""
+    },
+    {
+      "name": "alarm",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C5",
+      "hex": "e0c5",
+      "char": ""
+    },
+    {
+      "name": "timer",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C6",
+      "hex": "e0c6",
+      "char": ""
+    },
+    {
+      "name": "calendar",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C7",
+      "hex": "e0c7",
+      "char": ""
+    },
+    {
+      "name": "weather-sun",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C8",
+      "hex": "e0c8",
+      "char": ""
+    },
+    {
+      "name": "weather-moon",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0C9",
+      "hex": "e0c9",
+      "char": ""
+    },
+    {
+      "name": "weather-partly-cloudy",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0CA",
+      "hex": "e0ca",
+      "char": ""
+    },
+    {
+      "name": "weather-cloud",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0CB",
+      "hex": "e0cb",
+      "char": ""
+    },
+    {
+      "name": "weather-rain",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0CC",
+      "hex": "e0cc",
+      "char": ""
+    },
+    {
+      "name": "weather-heavy-rain",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0CD",
+      "hex": "e0cd",
+      "char": ""
+    },
+    {
+      "name": "weather-storm",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0CE",
+      "hex": "e0ce",
+      "char": ""
+    },
+    {
+      "name": "weather-snow",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0CF",
+      "hex": "e0cf",
+      "char": ""
+    },
+    {
+      "name": "weather-fog",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0D0",
+      "hex": "e0d0",
+      "char": ""
+    },
+    {
+      "name": "weather-wind",
+      "category": "Notifications, Time & Weather",
+      "codepoint": "U+E0D1",
+      "hex": "e0d1",
+      "char": ""
+    },
+    {
+      "name": "folder",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E0",
+      "hex": "e0e0",
+      "char": ""
+    },
+    {
+      "name": "folder-open",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E1",
+      "hex": "e0e1",
+      "char": ""
+    },
+    {
+      "name": "file",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E2",
+      "hex": "e0e2",
+      "char": ""
+    },
+    {
+      "name": "home",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E3",
+      "hex": "e0e3",
+      "char": ""
+    },
+    {
+      "name": "downloads",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E4",
+      "hex": "e0e4",
+      "char": ""
+    },
+    {
+      "name": "trash",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E5",
+      "hex": "e0e5",
+      "char": ""
+    },
+    {
+      "name": "trash-full",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E6",
+      "hex": "e0e6",
+      "char": ""
+    },
+    {
+      "name": "archive",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E7",
+      "hex": "e0e7",
+      "char": ""
+    },
+    {
+      "name": "symlink",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E8",
+      "hex": "e0e8",
+      "char": ""
+    },
+    {
+      "name": "clipboard",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0E9",
+      "hex": "e0e9",
+      "char": ""
+    },
+    {
+      "name": "copy",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0EA",
+      "hex": "e0ea",
+      "char": ""
+    },
+    {
+      "name": "cut",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0EB",
+      "hex": "e0eb",
+      "char": ""
+    },
+    {
+      "name": "paste",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0EC",
+      "hex": "e0ec",
+      "char": ""
+    },
+    {
+      "name": "screenshot",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0ED",
+      "hex": "e0ed",
+      "char": ""
+    },
+    {
+      "name": "screen-record",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0EE",
+      "hex": "e0ee",
+      "char": ""
+    },
+    {
+      "name": "color-picker",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0EF",
+      "hex": "e0ef",
+      "char": ""
+    },
+    {
+      "name": "calculator",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0F0",
+      "hex": "e0f0",
+      "char": ""
+    },
+    {
+      "name": "zoom",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0F1",
+      "hex": "e0f1",
+      "char": ""
+    },
+    {
+      "name": "bookmark",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0F2",
+      "hex": "e0f2",
+      "char": ""
+    },
+    {
+      "name": "pin",
+      "category": "Files & Utilities",
+      "codepoint": "U+E0F3",
+      "hex": "e0f3",
+      "char": ""
+    },
+    {
+      "name": "chevron-up",
+      "category": "UI & Navigation",
+      "codepoint": "U+E100",
+      "hex": "e100",
+      "char": ""
+    },
+    {
+      "name": "chevron-down",
+      "category": "UI & Navigation",
+      "codepoint": "U+E101",
+      "hex": "e101",
+      "char": ""
+    },
+    {
+      "name": "chevron-left",
+      "category": "UI & Navigation",
+      "codepoint": "U+E102",
+      "hex": "e102",
+      "char": ""
+    },
+    {
+      "name": "chevron-right",
+      "category": "UI & Navigation",
+      "codepoint": "U+E103",
+      "hex": "e103",
+      "char": ""
+    },
+    {
+      "name": "arrow-up",
+      "category": "UI & Navigation",
+      "codepoint": "U+E104",
+      "hex": "e104",
+      "char": ""
+    },
+    {
+      "name": "arrow-down",
+      "category": "UI & Navigation",
+      "codepoint": "U+E105",
+      "hex": "e105",
+      "char": ""
+    },
+    {
+      "name": "arrow-left",
+      "category": "UI & Navigation",
+      "codepoint": "U+E106",
+      "hex": "e106",
+      "char": ""
+    },
+    {
+      "name": "arrow-right",
+      "category": "UI & Navigation",
+      "codepoint": "U+E107",
+      "hex": "e107",
+      "char": ""
+    },
+    {
+      "name": "caret-up",
+      "category": "UI & Navigation",
+      "codepoint": "U+E108",
+      "hex": "e108",
+      "char": ""
+    },
+    {
+      "name": "caret-down",
+      "category": "UI & Navigation",
+      "codepoint": "U+E109",
+      "hex": "e109",
+      "char": ""
+    },
+    {
+      "name": "external-link",
+      "category": "UI & Navigation",
+      "codepoint": "U+E10A",
+      "hex": "e10a",
+      "char": ""
+    },
+    {
+      "name": "plus",
+      "category": "UI & Navigation",
+      "codepoint": "U+E10B",
+      "hex": "e10b",
+      "char": ""
+    },
+    {
+      "name": "minus",
+      "category": "UI & Navigation",
+      "codepoint": "U+E10C",
+      "hex": "e10c",
+      "char": ""
+    },
+    {
+      "name": "check",
+      "category": "UI & Navigation",
+      "codepoint": "U+E10D",
+      "hex": "e10d",
+      "char": ""
+    },
+    {
+      "name": "cross",
+      "category": "UI & Navigation",
+      "codepoint": "U+E10E",
+      "hex": "e10e",
+      "char": ""
+    },
+    {
+      "name": "menu",
+      "category": "UI & Navigation",
+      "codepoint": "U+E10F",
+      "hex": "e10f",
+      "char": ""
+    },
+    {
+      "name": "dots-h",
+      "category": "UI & Navigation",
+      "codepoint": "U+E110",
+      "hex": "e110",
+      "char": ""
+    },
+    {
+      "name": "dots-v",
+      "category": "UI & Navigation",
+      "codepoint": "U+E111",
+      "hex": "e111",
+      "char": ""
+    },
+    {
+      "name": "filter",
+      "category": "UI & Navigation",
+      "codepoint": "U+E112",
+      "hex": "e112",
+      "char": ""
+    },
+    {
+      "name": "sort",
+      "category": "UI & Navigation",
+      "codepoint": "U+E113",
+      "hex": "e113",
+      "char": ""
+    },
+    {
+      "name": "refresh",
+      "category": "UI & Navigation",
+      "codepoint": "U+E114",
+      "hex": "e114",
+      "char": ""
+    },
+    {
+      "name": "edit",
+      "category": "UI & Navigation",
+      "codepoint": "U+E115",
+      "hex": "e115",
+      "char": ""
+    },
+    {
+      "name": "eye",
+      "category": "UI & Navigation",
+      "codepoint": "U+E116",
+      "hex": "e116",
+      "char": ""
+    },
+    {
+      "name": "eye-off",
+      "category": "UI & Navigation",
+      "codepoint": "U+E117",
+      "hex": "e117",
+      "char": ""
+    },
+    {
+      "name": "warning",
+      "category": "UI & Navigation",
+      "codepoint": "U+E118",
+      "hex": "e118",
+      "char": ""
+    },
+    {
+      "name": "error",
+      "category": "UI & Navigation",
+      "codepoint": "U+E119",
+      "hex": "e119",
+      "char": ""
+    },
+    {
+      "name": "check-circle",
+      "category": "UI & Navigation",
+      "codepoint": "U+E11A",
+      "hex": "e11a",
+      "char": ""
+    },
+    {
+      "name": "shield",
+      "category": "UI & Navigation",
+      "codepoint": "U+E11B",
+      "hex": "e11b",
+      "char": ""
+    },
+    {
+      "name": "key",
+      "category": "UI & Navigation",
+      "codepoint": "U+E11C",
+      "hex": "e11c",
+      "char": ""
+    },
+    {
+      "name": "star",
+      "category": "UI & Navigation",
+      "codepoint": "U+E11D",
+      "hex": "e11d",
+      "char": ""
+    },
+    {
+      "name": "heart",
+      "category": "UI & Navigation",
+      "codepoint": "U+E11E",
+      "hex": "e11e",
+      "char": ""
+    },
+    {
+      "name": "tag",
+      "category": "UI & Navigation",
+      "codepoint": "U+E11F",
+      "hex": "e11f",
+      "char": ""
+    },
+    {
+      "name": "app-terminal",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E130",
+      "hex": "e130",
+      "char": ""
+    },
+    {
+      "name": "app-browser",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E131",
+      "hex": "e131",
+      "char": ""
+    },
+    {
+      "name": "app-files",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E132",
+      "hex": "e132",
+      "char": ""
+    },
+    {
+      "name": "app-code",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E133",
+      "hex": "e133",
+      "char": ""
+    },
+    {
+      "name": "app-text",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E134",
+      "hex": "e134",
+      "char": ""
+    },
+    {
+      "name": "app-mail",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E135",
+      "hex": "e135",
+      "char": ""
+    },
+    {
+      "name": "app-chat",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E136",
+      "hex": "e136",
+      "char": ""
+    },
+    {
+      "name": "app-video",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E137",
+      "hex": "e137",
+      "char": ""
+    },
+    {
+      "name": "app-image",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E138",
+      "hex": "e138",
+      "char": ""
+    },
+    {
+      "name": "app-store",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E139",
+      "hex": "e139",
+      "char": ""
+    },
+    {
+      "name": "app-cloud",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E13A",
+      "hex": "e13a",
+      "char": ""
+    },
+    {
+      "name": "app-git",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E13B",
+      "hex": "e13b",
+      "char": ""
+    },
+    {
+      "name": "app-container",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E13C",
+      "hex": "e13c",
+      "char": ""
+    },
+    {
+      "name": "app-linux",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E13D",
+      "hex": "e13d",
+      "char": ""
+    },
+    {
+      "name": "app-graphics",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E13E",
+      "hex": "e13e",
+      "char": ""
+    },
+    {
+      "name": "app-multimedia",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E13F",
+      "hex": "e13f",
+      "char": ""
+    },
+    {
+      "name": "app-office",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E140",
+      "hex": "e140",
+      "char": ""
+    },
+    {
+      "name": "app-utilities",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E141",
+      "hex": "e141",
+      "char": ""
+    },
+    {
+      "name": "vault",
+      "category": "Files & Utilities",
+      "codepoint": "U+E142",
+      "hex": "e142",
+      "char": ""
+    },
+    {
+      "name": "connect",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E143",
+      "hex": "e143",
+      "char": ""
+    },
+    {
+      "name": "disconnect",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E144",
+      "hex": "e144",
+      "char": ""
+    },
+    {
+      "name": "languages",
+      "category": "UI & Navigation",
+      "codepoint": "U+E145",
+      "hex": "e145",
+      "char": ""
+    },
+    {
+      "name": "mic-low",
+      "category": "Audio & Media",
+      "codepoint": "U+E146",
+      "hex": "e146",
+      "char": ""
+    },
+    {
+      "name": "mic-med",
+      "category": "Audio & Media",
+      "codepoint": "U+E147",
+      "hex": "e147",
+      "char": ""
+    },
+    {
+      "name": "mic-high",
+      "category": "Audio & Media",
+      "codepoint": "U+E148",
+      "hex": "e148",
+      "char": ""
+    },
+    {
+      "name": "news",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E149",
+      "hex": "e149",
+      "char": ""
+    },
+    {
+      "name": "bitcoin",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E14A",
+      "hex": "e14a",
+      "char": ""
+    },
+    {
+      "name": "recent-files",
+      "category": "Files & Utilities",
+      "codepoint": "U+E14B",
+      "hex": "e14b",
+      "char": ""
+    },
+    {
+      "name": "recent-locations",
+      "category": "Files & Utilities",
+      "codepoint": "U+E14C",
+      "hex": "e14c",
+      "char": ""
+    },
+    {
+      "name": "ai-agent",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E14D",
+      "hex": "e14d",
+      "char": ""
+    },
+    {
+      "name": "ai-sparkles",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E14E",
+      "hex": "e14e",
+      "char": ""
+    },
+    {
+      "name": "android",
+      "category": "Apps & Launcher",
+      "codepoint": "U+E14F",
+      "hex": "e14f",
+      "char": ""
+    },
+    {
+      "name": "screen-record-play",
+      "category": "Files & Utilities",
+      "codepoint": "U+E150",
+      "hex": "e150",
+      "char": ""
+    },
+    {
+      "name": "screen-record-pause",
+      "category": "Files & Utilities",
+      "codepoint": "U+E151",
+      "hex": "e151",
+      "char": ""
+    },
+    {
+      "name": "history",
+      "category": "UI & Navigation",
+      "codepoint": "U+E152",
+      "hex": "e152",
+      "char": ""
+    },
+    {
+      "name": "report",
+      "category": "Files & Utilities",
+      "codepoint": "U+E153",
+      "hex": "e153",
+      "char": ""
+    },
+    {
+      "name": "book",
+      "category": "Files & Utilities",
+      "codepoint": "U+E154",
+      "hex": "e154",
+      "char": ""
+    },
+    {
+      "name": "puzzle",
+      "category": "UI & Navigation",
+      "codepoint": "U+E155",
+      "hex": "e155",
+      "char": ""
+    },
+    {
+      "name": "zoom-out",
+      "category": "Files & Utilities",
+      "codepoint": "U+E156",
+      "hex": "e156",
+      "char": ""
+    },
+    {
+      "name": "desync",
+      "category": "Network & Connectivity",
+      "codepoint": "U+E157",
+      "hex": "e157",
+      "char": ""
+    },
+    {
+      "name": "mount",
+      "category": "Files & Utilities",
+      "codepoint": "U+E158",
+      "hex": "e158",
+      "char": ""
+    },
+    {
+      "name": "unmount",
+      "category": "Files & Utilities",
+      "codepoint": "U+E159",
+      "hex": "e159",
+      "char": ""
+    },
+    {
+      "name": "curve-linux",
+      "category": "System & Session",
+      "codepoint": "U+E15A",
+      "hex": "e15a",
+      "char": ""
+    }
+  ]
+}

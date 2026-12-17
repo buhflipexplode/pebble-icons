@@ -1,0 +1,21 @@
+Pebble
+
+Uniform solid and rounded icon font for Linux desktop shells, status bars,
+terminals, and launchers. Built for Curve Linux.
+
+Contents
+- Pebble.ttf: TrueType icon font with 236 glyphs (U+E000 through U+E15A),
+  including the Curve Linux dual-arc glyph at U+E15A (curve-linux).
+- Pebble.woff2: WOFF2 web font build of Pebble.
+- pebble.json: Machine-readable glyph index (name, category, codepoint, hex, char).
+- pebble.css: CSS @font-face and .pb-* helper classes.
+- pebble-cheatsheet.html: Offline searchable HTML reference with embedded font.
+- pebble-svgs.zip: All 236 source SVGs on a uniform 24x24 viewBox.
+- COPYING: 0BSD license.
+
+Installation
+Install Pebble.ttf into /usr/share/fonts/TTF or ~/.local/share/fonts and run
+fc-cache -f. On Curve Linux, install the pebble-fonts package from core.
+
+License
+0BSD. See COPYING for full terms.
