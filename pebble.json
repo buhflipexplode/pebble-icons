@@ -1,8 +1,8 @@
 {
   "fontFamily": "Pebble",
   "style": "Solid & Rounded",
-  "version": "1.1.0",
-  "count": 236,
+  "version": "1.2.0",
+  "count": 419,
   "icons": [
     {
       "name": "power",
@@ -1655,6 +1655,1287 @@
       "codepoint": "U+E15A",
       "hex": "e15a",
       "char": ""
+    },
+    {
+      "name": "rust",
+      "category": "Programming & Dev",
+      "codepoint": "U+E15B",
+      "hex": "e15b",
+      "char": ""
+    },
+    {
+      "name": "c",
+      "category": "Programming & Dev",
+      "codepoint": "U+E15C",
+      "hex": "e15c",
+      "char": ""
+    },
+    {
+      "name": "cpp",
+      "category": "Programming & Dev",
+      "codepoint": "U+E15D",
+      "hex": "e15d",
+      "char": ""
+    },
+    {
+      "name": "csharp",
+      "category": "Programming & Dev",
+      "codepoint": "U+E15E",
+      "hex": "e15e",
+      "char": ""
+    },
+    {
+      "name": "makefile",
+      "category": "Programming & Dev",
+      "codepoint": "U+E15F",
+      "hex": "e15f",
+      "char": ""
+    },
+    {
+      "name": "readme",
+      "category": "Programming & Dev",
+      "codepoint": "U+E160",
+      "hex": "e160",
+      "char": ""
+    },
+    {
+      "name": "header",
+      "category": "Programming & Dev",
+      "codepoint": "U+E161",
+      "hex": "e161",
+      "char": ""
+    },
+    {
+      "name": "java",
+      "category": "Programming & Dev",
+      "codepoint": "U+E162",
+      "hex": "e162",
+      "char": ""
+    },
+    {
+      "name": "jre",
+      "category": "Programming & Dev",
+      "codepoint": "U+E163",
+      "hex": "e163",
+      "char": ""
+    },
+    {
+      "name": "asm",
+      "category": "Programming & Dev",
+      "codepoint": "U+E164",
+      "hex": "e164",
+      "char": ""
+    },
+    {
+      "name": "sh",
+      "category": "Programming & Dev",
+      "codepoint": "U+E165",
+      "hex": "e165",
+      "char": ""
+    },
+    {
+      "name": "md",
+      "category": "Programming & Dev",
+      "codepoint": "U+E166",
+      "hex": "e166",
+      "char": ""
+    },
+    {
+      "name": "rst",
+      "category": "Programming & Dev",
+      "codepoint": "U+E167",
+      "hex": "e167",
+      "char": ""
+    },
+    {
+      "name": "php",
+      "category": "Programming & Dev",
+      "codepoint": "U+E168",
+      "hex": "e168",
+      "char": ""
+    },
+    {
+      "name": "py",
+      "category": "Programming & Dev",
+      "codepoint": "U+E169",
+      "hex": "e169",
+      "char": ""
+    },
+    {
+      "name": "html",
+      "category": "Programming & Dev",
+      "codepoint": "U+E16A",
+      "hex": "e16a",
+      "char": ""
+    },
+    {
+      "name": "css",
+      "category": "Programming & Dev",
+      "codepoint": "U+E16B",
+      "hex": "e16b",
+      "char": ""
+    },
+    {
+      "name": "js",
+      "category": "Programming & Dev",
+      "codepoint": "U+E16C",
+      "hex": "e16c",
+      "char": ""
+    },
+    {
+      "name": "sql",
+      "category": "Programming & Dev",
+      "codepoint": "U+E16D",
+      "hex": "e16d",
+      "char": ""
+    },
+    {
+      "name": "zig",
+      "category": "Programming & Dev",
+      "codepoint": "U+E16E",
+      "hex": "e16e",
+      "char": ""
+    },
+    {
+      "name": "swift",
+      "category": "Programming & Dev",
+      "codepoint": "U+E16F",
+      "hex": "e16f",
+      "char": ""
+    },
+    {
+      "name": "golang",
+      "category": "Programming & Dev",
+      "codepoint": "U+E170",
+      "hex": "e170",
+      "char": ""
+    },
+    {
+      "name": "lua",
+      "category": "Programming & Dev",
+      "codepoint": "U+E171",
+      "hex": "e171",
+      "char": ""
+    },
+    {
+      "name": "typescript",
+      "category": "Programming & Dev",
+      "codepoint": "U+E172",
+      "hex": "e172",
+      "char": ""
+    },
+    {
+      "name": "powershell",
+      "category": "Programming & Dev",
+      "codepoint": "U+E173",
+      "hex": "e173",
+      "char": ""
+    },
+    {
+      "name": "ruby",
+      "category": "Programming & Dev",
+      "codepoint": "U+E174",
+      "hex": "e174",
+      "char": ""
+    },
+    {
+      "name": "dart",
+      "category": "Programming & Dev",
+      "codepoint": "U+E175",
+      "hex": "e175",
+      "char": ""
+    },
+    {
+      "name": "perl",
+      "category": "Programming & Dev",
+      "codepoint": "U+E176",
+      "hex": "e176",
+      "char": ""
+    },
+    {
+      "name": "matlab",
+      "category": "Programming & Dev",
+      "codepoint": "U+E177",
+      "hex": "e177",
+      "char": ""
+    },
+    {
+      "name": "dotnet",
+      "category": "Programming & Dev",
+      "codepoint": "U+E178",
+      "hex": "e178",
+      "char": ""
+    },
+    {
+      "name": "vala",
+      "category": "Programming & Dev",
+      "codepoint": "U+E179",
+      "hex": "e179",
+      "char": ""
+    },
+    {
+      "name": "gdscript",
+      "category": "Programming & Dev",
+      "codepoint": "U+E17A",
+      "hex": "e17a",
+      "char": ""
+    },
+    {
+      "name": "lisp",
+      "category": "Programming & Dev",
+      "codepoint": "U+E17B",
+      "hex": "e17b",
+      "char": ""
+    },
+    {
+      "name": "ini",
+      "category": "Programming & Dev",
+      "codepoint": "U+E17C",
+      "hex": "e17c",
+      "char": ""
+    },
+    {
+      "name": "rc",
+      "category": "Programming & Dev",
+      "codepoint": "U+E17D",
+      "hex": "e17d",
+      "char": ""
+    },
+    {
+      "name": "service",
+      "category": "Programming & Dev",
+      "codepoint": "U+E17E",
+      "hex": "e17e",
+      "char": ""
+    },
+    {
+      "name": "json",
+      "category": "Programming & Dev",
+      "codepoint": "U+E17F",
+      "hex": "e17f",
+      "char": ""
+    },
+    {
+      "name": "cfg",
+      "category": "Programming & Dev",
+      "codepoint": "U+E180",
+      "hex": "e180",
+      "char": ""
+    },
+    {
+      "name": "ide",
+      "category": "Programming & Dev",
+      "codepoint": "U+E181",
+      "hex": "e181",
+      "char": ""
+    },
+    {
+      "name": "discord",
+      "category": "Apps",
+      "codepoint": "U+E182",
+      "hex": "e182",
+      "char": ""
+    },
+    {
+      "name": "discord-badge",
+      "category": "Apps",
+      "codepoint": "U+E183",
+      "hex": "e183",
+      "char": ""
+    },
+    {
+      "name": "spotify",
+      "category": "Apps",
+      "codepoint": "U+E184",
+      "hex": "e184",
+      "char": ""
+    },
+    {
+      "name": "telegram",
+      "category": "Apps",
+      "codepoint": "U+E185",
+      "hex": "e185",
+      "char": ""
+    },
+    {
+      "name": "telegram-badge",
+      "category": "Apps",
+      "codepoint": "U+E186",
+      "hex": "e186",
+      "char": ""
+    },
+    {
+      "name": "obs-record",
+      "category": "Apps",
+      "codepoint": "U+E187",
+      "hex": "e187",
+      "char": ""
+    },
+    {
+      "name": "obs-pause",
+      "category": "Apps",
+      "codepoint": "U+E188",
+      "hex": "e188",
+      "char": ""
+    },
+    {
+      "name": "obs-stream",
+      "category": "Apps",
+      "codepoint": "U+E189",
+      "hex": "e189",
+      "char": ""
+    },
+    {
+      "name": "gemini",
+      "category": "Apps",
+      "codepoint": "U+E18A",
+      "hex": "e18a",
+      "char": ""
+    },
+    {
+      "name": "chatgpt",
+      "category": "Apps",
+      "codepoint": "U+E18B",
+      "hex": "e18b",
+      "char": ""
+    },
+    {
+      "name": "claude",
+      "category": "Apps",
+      "codepoint": "U+E18C",
+      "hex": "e18c",
+      "char": ""
+    },
+    {
+      "name": "chrome",
+      "category": "Apps",
+      "codepoint": "U+E18D",
+      "hex": "e18d",
+      "char": ""
+    },
+    {
+      "name": "unity",
+      "category": "Apps",
+      "codepoint": "U+E18E",
+      "hex": "e18e",
+      "char": ""
+    },
+    {
+      "name": "unreal",
+      "category": "Apps",
+      "codepoint": "U+E18F",
+      "hex": "e18f",
+      "char": ""
+    },
+    {
+      "name": "blender",
+      "category": "Apps",
+      "codepoint": "U+E190",
+      "hex": "e190",
+      "char": ""
+    },
+    {
+      "name": "docs",
+      "category": "Apps",
+      "codepoint": "U+E191",
+      "hex": "e191",
+      "char": ""
+    },
+    {
+      "name": "spreadsheet",
+      "category": "Apps",
+      "codepoint": "U+E192",
+      "hex": "e192",
+      "char": ""
+    },
+    {
+      "name": "presentation",
+      "category": "Apps",
+      "codepoint": "U+E193",
+      "hex": "e193",
+      "char": ""
+    },
+    {
+      "name": "reddit",
+      "category": "Sites",
+      "codepoint": "U+E194",
+      "hex": "e194",
+      "char": ""
+    },
+    {
+      "name": "twitter",
+      "category": "Sites",
+      "codepoint": "U+E195",
+      "hex": "e195",
+      "char": ""
+    },
+    {
+      "name": "github",
+      "category": "Sites",
+      "codepoint": "U+E196",
+      "hex": "e196",
+      "char": ""
+    },
+    {
+      "name": "twitch",
+      "category": "Sites",
+      "codepoint": "U+E197",
+      "hex": "e197",
+      "char": ""
+    },
+    {
+      "name": "huggingface",
+      "category": "Sites",
+      "codepoint": "U+E198",
+      "hex": "e198",
+      "char": ""
+    },
+    {
+      "name": "wikipedia",
+      "category": "Sites",
+      "codepoint": "U+E199",
+      "hex": "e199",
+      "char": ""
+    },
+    {
+      "name": "macos",
+      "category": "OS",
+      "codepoint": "U+E19A",
+      "hex": "e19a",
+      "char": ""
+    },
+    {
+      "name": "windows",
+      "category": "OS",
+      "codepoint": "U+E19B",
+      "hex": "e19b",
+      "char": ""
+    },
+    {
+      "name": "class-warrior",
+      "category": "Classes & Roles",
+      "codepoint": "U+E19C",
+      "hex": "e19c",
+      "char": ""
+    },
+    {
+      "name": "class-tank",
+      "category": "Classes & Roles",
+      "codepoint": "U+E19D",
+      "hex": "e19d",
+      "char": ""
+    },
+    {
+      "name": "class-berserker",
+      "category": "Classes & Roles",
+      "codepoint": "U+E19E",
+      "hex": "e19e",
+      "char": ""
+    },
+    {
+      "name": "class-paladin",
+      "category": "Classes & Roles",
+      "codepoint": "U+E19F",
+      "hex": "e19f",
+      "char": ""
+    },
+    {
+      "name": "class-mage",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A0",
+      "hex": "e1a0",
+      "char": ""
+    },
+    {
+      "name": "class-necromancer",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A1",
+      "hex": "e1a1",
+      "char": ""
+    },
+    {
+      "name": "class-cleric",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A2",
+      "hex": "e1a2",
+      "char": ""
+    },
+    {
+      "name": "class-druid",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A3",
+      "hex": "e1a3",
+      "char": ""
+    },
+    {
+      "name": "class-ranger",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A4",
+      "hex": "e1a4",
+      "char": ""
+    },
+    {
+      "name": "class-rogue",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A5",
+      "hex": "e1a5",
+      "char": ""
+    },
+    {
+      "name": "class-bard",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A6",
+      "hex": "e1a6",
+      "char": ""
+    },
+    {
+      "name": "class-monk",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A7",
+      "hex": "e1a7",
+      "char": ""
+    },
+    {
+      "name": "class-engineer",
+      "category": "Classes & Roles",
+      "codepoint": "U+E1A8",
+      "hex": "e1a8",
+      "char": ""
+    },
+    {
+      "name": "sword",
+      "category": "Weapons",
+      "codepoint": "U+E1A9",
+      "hex": "e1a9",
+      "char": ""
+    },
+    {
+      "name": "greatsword",
+      "category": "Weapons",
+      "codepoint": "U+E1AA",
+      "hex": "e1aa",
+      "char": ""
+    },
+    {
+      "name": "crossed-swords",
+      "category": "Weapons",
+      "codepoint": "U+E1AB",
+      "hex": "e1ab",
+      "char": ""
+    },
+    {
+      "name": "dagger",
+      "category": "Weapons",
+      "codepoint": "U+E1AC",
+      "hex": "e1ac",
+      "char": ""
+    },
+    {
+      "name": "axe",
+      "category": "Weapons",
+      "codepoint": "U+E1AD",
+      "hex": "e1ad",
+      "char": ""
+    },
+    {
+      "name": "hammer",
+      "category": "Weapons",
+      "codepoint": "U+E1AE",
+      "hex": "e1ae",
+      "char": ""
+    },
+    {
+      "name": "spear",
+      "category": "Weapons",
+      "codepoint": "U+E1AF",
+      "hex": "e1af",
+      "char": ""
+    },
+    {
+      "name": "bow",
+      "category": "Weapons",
+      "codepoint": "U+E1B0",
+      "hex": "e1b0",
+      "char": ""
+    },
+    {
+      "name": "quiver",
+      "category": "Weapons",
+      "codepoint": "U+E1B1",
+      "hex": "e1b1",
+      "char": ""
+    },
+    {
+      "name": "crossbow",
+      "category": "Weapons",
+      "codepoint": "U+E1B2",
+      "hex": "e1b2",
+      "char": ""
+    },
+    {
+      "name": "staff",
+      "category": "Weapons",
+      "codepoint": "U+E1B3",
+      "hex": "e1b3",
+      "char": ""
+    },
+    {
+      "name": "wand",
+      "category": "Weapons",
+      "codepoint": "U+E1B4",
+      "hex": "e1b4",
+      "char": ""
+    },
+    {
+      "name": "spellbook",
+      "category": "Weapons",
+      "codepoint": "U+E1B5",
+      "hex": "e1b5",
+      "char": ""
+    },
+    {
+      "name": "scythe",
+      "category": "Weapons",
+      "codepoint": "U+E1B6",
+      "hex": "e1b6",
+      "char": ""
+    },
+    {
+      "name": "pistol",
+      "category": "Weapons",
+      "codepoint": "U+E1B7",
+      "hex": "e1b7",
+      "char": ""
+    },
+    {
+      "name": "bomb",
+      "category": "Weapons",
+      "codepoint": "U+E1B8",
+      "hex": "e1b8",
+      "char": ""
+    },
+    {
+      "name": "helmet",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1B9",
+      "hex": "e1b9",
+      "char": ""
+    },
+    {
+      "name": "chestplate",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1BA",
+      "hex": "e1ba",
+      "char": ""
+    },
+    {
+      "name": "armor-shield",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1BB",
+      "hex": "e1bb",
+      "char": ""
+    },
+    {
+      "name": "gauntlets",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1BC",
+      "hex": "e1bc",
+      "char": ""
+    },
+    {
+      "name": "boots",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1BD",
+      "hex": "e1bd",
+      "char": ""
+    },
+    {
+      "name": "cloak",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1BE",
+      "hex": "e1be",
+      "char": ""
+    },
+    {
+      "name": "ring",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1BF",
+      "hex": "e1bf",
+      "char": ""
+    },
+    {
+      "name": "amulet",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1C0",
+      "hex": "e1c0",
+      "char": ""
+    },
+    {
+      "name": "crown",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1C1",
+      "hex": "e1c1",
+      "char": ""
+    },
+    {
+      "name": "belt",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1C2",
+      "hex": "e1c2",
+      "char": ""
+    },
+    {
+      "name": "backpack",
+      "category": "Armor & Gear",
+      "codepoint": "U+E1C3",
+      "hex": "e1c3",
+      "char": ""
+    },
+    {
+      "name": "potion-hp",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1C4",
+      "hex": "e1c4",
+      "char": ""
+    },
+    {
+      "name": "potion-mp",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1C5",
+      "hex": "e1c5",
+      "char": ""
+    },
+    {
+      "name": "flask",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1C6",
+      "hex": "e1c6",
+      "char": ""
+    },
+    {
+      "name": "scroll",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1C7",
+      "hex": "e1c7",
+      "char": ""
+    },
+    {
+      "name": "chest-closed",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1C8",
+      "hex": "e1c8",
+      "char": ""
+    },
+    {
+      "name": "chest-open",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1C9",
+      "hex": "e1c9",
+      "char": ""
+    },
+    {
+      "name": "coin",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1CA",
+      "hex": "e1ca",
+      "char": ""
+    },
+    {
+      "name": "gold-pouch",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1CB",
+      "hex": "e1cb",
+      "char": ""
+    },
+    {
+      "name": "gem",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1CC",
+      "hex": "e1cc",
+      "char": ""
+    },
+    {
+      "name": "meat",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1CD",
+      "hex": "e1cd",
+      "char": ""
+    },
+    {
+      "name": "herb",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1CE",
+      "hex": "e1ce",
+      "char": ""
+    },
+    {
+      "name": "mushroom",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1CF",
+      "hex": "e1cf",
+      "char": ""
+    },
+    {
+      "name": "ore",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1D0",
+      "hex": "e1d0",
+      "char": ""
+    },
+    {
+      "name": "wood",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1D1",
+      "hex": "e1d1",
+      "char": ""
+    },
+    {
+      "name": "anvil",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1D2",
+      "hex": "e1d2",
+      "char": ""
+    },
+    {
+      "name": "cauldron",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1D3",
+      "hex": "e1d3",
+      "char": ""
+    },
+    {
+      "name": "campfire",
+      "category": "Consumables & Loot",
+      "codepoint": "U+E1D4",
+      "hex": "e1d4",
+      "char": ""
+    },
+    {
+      "name": "stat-hp",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1D5",
+      "hex": "e1d5",
+      "char": ""
+    },
+    {
+      "name": "stat-mp",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1D6",
+      "hex": "e1d6",
+      "char": ""
+    },
+    {
+      "name": "stat-stamina",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1D7",
+      "hex": "e1d7",
+      "char": ""
+    },
+    {
+      "name": "stat-attack",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1D8",
+      "hex": "e1d8",
+      "char": ""
+    },
+    {
+      "name": "stat-defense",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1D9",
+      "hex": "e1d9",
+      "char": ""
+    },
+    {
+      "name": "stat-speed",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1DA",
+      "hex": "e1da",
+      "char": ""
+    },
+    {
+      "name": "stat-crit",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1DB",
+      "hex": "e1db",
+      "char": ""
+    },
+    {
+      "name": "stat-luck",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1DC",
+      "hex": "e1dc",
+      "char": ""
+    },
+    {
+      "name": "stat-xp",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1DD",
+      "hex": "e1dd",
+      "char": ""
+    },
+    {
+      "name": "stat-skill-points",
+      "category": "Stats & Attributes",
+      "codepoint": "U+E1DE",
+      "hex": "e1de",
+      "char": ""
+    },
+    {
+      "name": "status-poison",
+      "category": "Status Effects",
+      "codepoint": "U+E1DF",
+      "hex": "e1df",
+      "char": ""
+    },
+    {
+      "name": "status-burn",
+      "category": "Status Effects",
+      "codepoint": "U+E1E0",
+      "hex": "e1e0",
+      "char": ""
+    },
+    {
+      "name": "status-freeze",
+      "category": "Status Effects",
+      "codepoint": "U+E1E1",
+      "hex": "e1e1",
+      "char": ""
+    },
+    {
+      "name": "status-shock",
+      "category": "Status Effects",
+      "codepoint": "U+E1E2",
+      "hex": "e1e2",
+      "char": ""
+    },
+    {
+      "name": "status-bleed",
+      "category": "Status Effects",
+      "codepoint": "U+E1E3",
+      "hex": "e1e3",
+      "char": ""
+    },
+    {
+      "name": "status-stun",
+      "category": "Status Effects",
+      "codepoint": "U+E1E4",
+      "hex": "e1e4",
+      "char": ""
+    },
+    {
+      "name": "status-sleep",
+      "category": "Status Effects",
+      "codepoint": "U+E1E5",
+      "hex": "e1e5",
+      "char": ""
+    },
+    {
+      "name": "status-silence",
+      "category": "Status Effects",
+      "codepoint": "U+E1E6",
+      "hex": "e1e6",
+      "char": ""
+    },
+    {
+      "name": "status-blind",
+      "category": "Status Effects",
+      "codepoint": "U+E1E7",
+      "hex": "e1e7",
+      "char": ""
+    },
+    {
+      "name": "status-curse",
+      "category": "Status Effects",
+      "codepoint": "U+E1E8",
+      "hex": "e1e8",
+      "char": ""
+    },
+    {
+      "name": "status-regen",
+      "category": "Status Effects",
+      "codepoint": "U+E1E9",
+      "hex": "e1e9",
+      "char": ""
+    },
+    {
+      "name": "status-haste",
+      "category": "Status Effects",
+      "codepoint": "U+E1EA",
+      "hex": "e1ea",
+      "char": ""
+    },
+    {
+      "name": "status-barrier",
+      "category": "Status Effects",
+      "codepoint": "U+E1EB",
+      "hex": "e1eb",
+      "char": ""
+    },
+    {
+      "name": "status-stealth",
+      "category": "Status Effects",
+      "codepoint": "U+E1EC",
+      "hex": "e1ec",
+      "char": ""
+    },
+    {
+      "name": "elem-fire",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1ED",
+      "hex": "e1ed",
+      "char": ""
+    },
+    {
+      "name": "elem-water",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1EE",
+      "hex": "e1ee",
+      "char": ""
+    },
+    {
+      "name": "elem-ice",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1EF",
+      "hex": "e1ef",
+      "char": ""
+    },
+    {
+      "name": "elem-earth",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F0",
+      "hex": "e1f0",
+      "char": ""
+    },
+    {
+      "name": "elem-wind",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F1",
+      "hex": "e1f1",
+      "char": ""
+    },
+    {
+      "name": "elem-lightning",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F2",
+      "hex": "e1f2",
+      "char": ""
+    },
+    {
+      "name": "elem-nature",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F3",
+      "hex": "e1f3",
+      "char": ""
+    },
+    {
+      "name": "elem-light",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F4",
+      "hex": "e1f4",
+      "char": ""
+    },
+    {
+      "name": "elem-dark",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F5",
+      "hex": "e1f5",
+      "char": ""
+    },
+    {
+      "name": "elem-arcane",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F6",
+      "hex": "e1f6",
+      "char": ""
+    },
+    {
+      "name": "summon",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F7",
+      "hex": "e1f7",
+      "char": ""
+    },
+    {
+      "name": "nuke",
+      "category": "Elements & Magic",
+      "codepoint": "U+E1F8",
+      "hex": "e1f8",
+      "char": ""
+    },
+    {
+      "name": "quest-available",
+      "category": "World & Quests",
+      "codepoint": "U+E1F9",
+      "hex": "e1f9",
+      "char": ""
+    },
+    {
+      "name": "quest-turnin",
+      "category": "World & Quests",
+      "codepoint": "U+E1FA",
+      "hex": "e1fa",
+      "char": ""
+    },
+    {
+      "name": "map",
+      "category": "World & Quests",
+      "codepoint": "U+E1FB",
+      "hex": "e1fb",
+      "char": ""
+    },
+    {
+      "name": "compass",
+      "category": "World & Quests",
+      "codepoint": "U+E1FC",
+      "hex": "e1fc",
+      "char": ""
+    },
+    {
+      "name": "waypoint",
+      "category": "World & Quests",
+      "codepoint": "U+E1FD",
+      "hex": "e1fd",
+      "char": ""
+    },
+    {
+      "name": "portal",
+      "category": "World & Quests",
+      "codepoint": "U+E1FE",
+      "hex": "e1fe",
+      "char": ""
+    },
+    {
+      "name": "castle",
+      "category": "World & Quests",
+      "codepoint": "U+E1FF",
+      "hex": "e1ff",
+      "char": ""
+    },
+    {
+      "name": "dungeon",
+      "category": "World & Quests",
+      "codepoint": "U+E200",
+      "hex": "e200",
+      "char": ""
+    },
+    {
+      "name": "tent",
+      "category": "World & Quests",
+      "codepoint": "U+E201",
+      "hex": "e201",
+      "char": ""
+    },
+    {
+      "name": "shop",
+      "category": "World & Quests",
+      "codepoint": "U+E202",
+      "hex": "e202",
+      "char": ""
+    },
+    {
+      "name": "boss-skull",
+      "category": "World & Quests",
+      "codepoint": "U+E203",
+      "hex": "e203",
+      "char": ""
+    },
+    {
+      "name": "dragon",
+      "category": "World & Quests",
+      "codepoint": "U+E204",
+      "hex": "e204",
+      "char": ""
+    },
+    {
+      "name": "grave",
+      "category": "World & Quests",
+      "codepoint": "U+E205",
+      "hex": "e205",
+      "char": ""
+    },
+    {
+      "name": "pet",
+      "category": "World & Quests",
+      "codepoint": "U+E206",
+      "hex": "e206",
+      "char": ""
+    },
+    {
+      "name": "skill-tree",
+      "category": "Progression & HUD",
+      "codepoint": "U+E207",
+      "hex": "e207",
+      "char": ""
+    },
+    {
+      "name": "trophy",
+      "category": "Progression & HUD",
+      "codepoint": "U+E208",
+      "hex": "e208",
+      "char": ""
+    },
+    {
+      "name": "medal",
+      "category": "Progression & HUD",
+      "codepoint": "U+E209",
+      "hex": "e209",
+      "char": ""
+    },
+    {
+      "name": "guild",
+      "category": "Progression & HUD",
+      "codepoint": "U+E20A",
+      "hex": "e20a",
+      "char": ""
+    },
+    {
+      "name": "trade",
+      "category": "Progression & HUD",
+      "codepoint": "U+E20B",
+      "hex": "e20b",
+      "char": ""
+    },
+    {
+      "name": "dice-d6",
+      "category": "Progression & HUD",
+      "codepoint": "U+E20C",
+      "hex": "e20c",
+      "char": ""
+    },
+    {
+      "name": "dice-d20",
+      "category": "Progression & HUD",
+      "codepoint": "U+E20D",
+      "hex": "e20d",
+      "char": ""
+    },
+    {
+      "name": "playing-card",
+      "category": "Progression & HUD",
+      "codepoint": "U+E20E",
+      "hex": "e20e",
+      "char": ""
+    },
+    {
+      "name": "hourglass",
+      "category": "Progression & HUD",
+      "codepoint": "U+E20F",
+      "hex": "e20f",
+      "char": ""
+    },
+    {
+      "name": "checkpoint",
+      "category": "Progression & HUD",
+      "codepoint": "U+E210",
+      "hex": "e210",
+      "char": ""
+    },
+    {
+      "name": "revive",
+      "category": "Progression & HUD",
+      "codepoint": "U+E211",
+      "hex": "e211",
+      "char": ""
     }
   ]
 }
